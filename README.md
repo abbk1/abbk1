@@ -41,9 +41,8 @@ An interactive application comparing neural networks and Random Forest for credi
 
 A data analytics project exploring urban traffic density.
 
-**[Vaccination Tracker System](https://github.com/abbk1/VaccinationTrackerSystem)**
-
-A software application for managing vaccination records.
+[**Smart Waste Management – Organic Waste Collection Priority**](https://github.com/abbk1/Organic-Waste-Collection-Priority)
+A machine learning project for prioritizing organic waste collection using environmental and operational data, including temperature and humidity.
 
 **[Hostel Allocation Management System](https://github.com/abbk1/online_hostel_allocation_management_system)**
 
