@@ -1,16 +1,59 @@
-## I’m Abubakar Sajo. I’m an MSc Data Analytics student at Altınbaş University, interested in machine learning, natural language processing, and AI for social impact.
+# Hi, I'm Abubakar Sajo 👋
 
-<!--
-**abbk1/abbk1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science graduate from Nigeria, currently pursuing an MSc in Data Analytics at Altınbaş University, Türkiye.
 
-Here are some ideas to get you started:
+My background includes software development, database management and IT instruction. My current academic work focuses on machine learning, natural language processing and applied data analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Research Interests
+
+- Machine Learning
+- Natural Language Processing (NLP)
+- Imbalanced Data Classification
+- Predictive Analytics
+- AI for Socioeconomic Challenges
+
+### Current Research
+
+My master's research focuses on the automatic classification of student dormitory service complaints using TF-IDF and machine learning models.
+
+I am examining the effect of class imbalance and SMOTE resampling on classification performance, particularly for minority categories.
+
+### Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, PHP, JavaScript |
+| Machine Learning | Scikit-learn, Imbalanced-learn |
+| Natural Language Processing | spaCy, TF-IDF |
+| Data Analysis | Pandas, NumPy, Excel |
+| Databases | MySQL, SQL Server |
+| Data Visualization | Matplotlib, Power BI |
+| Software Development | HTML, CSS, Bootstrap, Streamlit |
+| Version Control | Git, GitHub |
+
+### Selected Projects
+
+**[Credit Default Studio](https://github.com/abbk1/ML-Analytics)**
+
+An interactive application comparing neural networks and Random Forest for credit default prediction.
+
+**[Urban Traffic Density Analysis](https://github.com/abbk1/Urban-Traffic-Density-Analysis)**
+
+A data analytics project exploring urban traffic density.
+
+**[Vaccination Tracker System](https://github.com/abbk1/VaccinationTrackerSystem)**
+
+A software application for managing vaccination records.
+
+**[Hostel Allocation Management System](https://github.com/abbk1/online_hostel_allocation_management_system)**
+
+A web-based system for managing student accommodation and hostel allocation.
+
+### Academic and Professional Interests
+
+I am interested in research collaborations, teaching and opportunities to further my studies in machine learning, NLP and data science.
+
+### Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/abksajo/)
+- [GitHub](https://github.com/abbk1)
