@@ -1,4 +1,4 @@
-## Hi there 👋
+## I’m Abubakar Sajo. I’m an MSc Data Analytics student at Altınbaş University, interested in machine learning, natural language processing, and AI for social impact.
 
 <!--
 **abbk1/abbk1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
